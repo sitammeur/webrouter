@@ -16,7 +16,7 @@
 [![Documentation](https://img.shields.io/badge/docs-docs.webrouter.net-202c26)](https://docs.webrouter.net)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/MGztFWSjZh)
 
-WebRouter gives your AI agents one typed interface for search, extract, research, live data and browsers across about 30 providers, with automatic fallback and spending limits.
+WebRouter gives your AI agents one typed interface to the web, across about 30 providers, with automatic fallback and spending limits. Use it from Python, the CLI, or as an MCP server.
 
 <!-- <video src=""></video> -->
 
