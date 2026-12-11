@@ -1,30 +1,32 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Nimbleway/webrouter/main/docs/assets/webrouter-mascot.png" alt="WebRouter" width="360">
-</p>
+<div align="center">
 
-<h1 align="center">WebRouter</h1>
+<a href="https://github.com/Nimbleway/webrouter" target="_blank">
+  <img
+    alt="WebRouter"
+    src="https://raw.githubusercontent.com/Nimbleway/webrouter/main/docs/assets/webrouter-mascot.png"
+    width="120"
+  >
+</a>
 
-<p align="center"><strong>The open source standard for agent web access.</strong><br>
-One typed interface for search, extract, answer, research, live data and browsers, across about 30 providers.</p>
+## The open source standard for agent web access
 
-<p align="center">
-  <a href="https://pypi.org/project/webrouter/"><img src="https://img.shields.io/pypi/v/webrouter?color=202c26&label=pypi" alt="PyPI"></a>
-  <a href="https://github.com/Nimbleway/webrouter/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-202c26" alt="License: Apache 2.0"></a>
-  <a href="https://pypi.org/project/webrouter/"><img src="https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-202c26" alt="Python 3.11 to 3.13"></a>
-  <a href="https://github.com/Nimbleway/webrouter/actions/workflows/ci.yml"><img src="https://github.com/Nimbleway/webrouter/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
-  <a href="https://glama.ai/mcp/servers/Nimbleway/webrouter"><img src="https://glama.ai/mcp/servers/Nimbleway/webrouter/badges/score.svg" alt="WebRouter MCP server on Glama"></a>
-  <a href="https://discord.gg/MGztFWSjZh"><img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white" alt="Join WebRouter on Discord"></a>
-</p>
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-202c26)](https://github.com/Nimbleway/webrouter/blob/main/LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/webrouter?color=202c26&label=pypi)](https://pypi.org/project/webrouter/)
+[![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-202c26)](https://pypi.org/project/webrouter/)
+[![Documentation](https://img.shields.io/badge/docs-docs.webrouter.net-202c26)](https://docs.webrouter.net)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/MGztFWSjZh)
 
-<p align="center">
-  <a href="https://docs.webrouter.net"><strong>Documentation</strong></a> ·
-  <a href="https://docs.webrouter.net/quickstart">Quickstart</a> ·
-  <a href="https://docs.webrouter.net/providers">Providers</a> ·
-  <a href="https://github.com/Nimbleway/webrouter/tree/main/examples">Examples</a> ·
-  <a href="https://webench.net">WeBench</a> ·
-  <a href="https://webrouter.net">Website</a> ·
-  <a href="https://discord.gg/MGztFWSjZh">Discord</a>
-</p>
+WebRouter gives your AI agents one typed interface to the web. Search, extract, answer, research, live data and browsers across about 30 providers, with automatic fallback and spending limits. A Python library, a CLI, and an MCP server for Claude Code, Cursor, and other MCP clients.
+
+<!-- <video src=""></video> -->
+
+</div>
+
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
 
 > **Developer preview:** the API may change before 1.0. Share feedback on [Discord](https://discord.gg/MGztFWSjZh).
 
