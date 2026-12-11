@@ -4,7 +4,7 @@
   <img
     alt="WebRouter"
     src="https://raw.githubusercontent.com/Nimbleway/webrouter/main/docs/assets/webrouter-mascot.png"
-    width="120"
+    width="200"
   >
 </a>
 
